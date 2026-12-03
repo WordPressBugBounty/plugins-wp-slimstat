@@ -107,7 +107,6 @@ class ComposerStaticInit218de6ada5bccdc9e632ba1181c21f7e
         'SlimStat\\Services\\Admin\\Notification\\NotificationManager' => __DIR__ . '/../..' . '/src/Services/Admin/Notification/NotificationManager.php',
         'SlimStat\\Services\\Admin\\Notification\\NotificationProcessor' => __DIR__ . '/../..' . '/src/Services/Admin/Notification/NotificationProcessor.php',
         'SlimStat\\Services\\Admin\\VideoTutorials' => __DIR__ . '/../..' . '/src/Services/Admin/VideoTutorials.php',
-        'SlimStat\\Services\\BlackFriday2026' => __DIR__ . '/../..' . '/src/Services/BlackFriday2026.php',
         'SlimStat\\Services\\Browscap' => __DIR__ . '/../..' . '/src/Services/Browscap.php',
         'SlimStat\\Services\\Compliance\\ComplianceManager' => __DIR__ . '/../..' . '/src/Services/Compliance/ComplianceManager.php',
         'SlimStat\\Services\\Compliance\\Integrations\\ComplianceIntegrationInterface' => __DIR__ . '/../..' . '/src/Services/Compliance/Integrations/ComplianceIntegrationInterface.php',

@@ -92,7 +92,6 @@ return array(
     'SlimStat\\Services\\Admin\\Notification\\NotificationManager' => $baseDir . '/src/Services/Admin/Notification/NotificationManager.php',
     'SlimStat\\Services\\Admin\\Notification\\NotificationProcessor' => $baseDir . '/src/Services/Admin/Notification/NotificationProcessor.php',
     'SlimStat\\Services\\Admin\\VideoTutorials' => $baseDir . '/src/Services/Admin/VideoTutorials.php',
-    'SlimStat\\Services\\BlackFriday2026' => $baseDir . '/src/Services/BlackFriday2026.php',
     'SlimStat\\Services\\Browscap' => $baseDir . '/src/Services/Browscap.php',
     'SlimStat\\Services\\Compliance\\ComplianceManager' => $baseDir . '/src/Services/Compliance/ComplianceManager.php',
     'SlimStat\\Services\\Compliance\\Integrations\\ComplianceIntegrationInterface' => $baseDir . '/src/Services/Compliance/Integrations/ComplianceIntegrationInterface.php',
